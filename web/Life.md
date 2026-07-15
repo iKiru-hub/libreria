@@ -1,0 +1,1 @@
+It emerged during the Archean eon in Earth history, with the oldest traces of life dating back 4100MYA.
