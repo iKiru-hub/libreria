@@ -1,8 +1,13 @@
 ---
 title: "The evolution of associative learning: A factor in the Cambrian explosion"
-authors: "Simona Ginsburg, Jablonka Eva"
-date: '2010'
+authors: Simona Ginsburg, Jablonka Eva
+date: "2010"
 tags:
+  - evolution
+  - ecology
+  - neurobiology
+  - neuroevolution
+  - learning
 ---
 ### Abstract
 ---

@@ -13,8 +13,9 @@ Decrease in transmitter release, typically involving Ca++
 **long-term dynamics**
 Decrease in active locations of transmitter release
 
-Slime moulds are aneural life forms, and among the simplest organisms, with documented habituation processes, possibly relying on epigenetic changes of chemoreceptors ([[Habituation in non-neural organisms - evidence from slime moulds [boisseau2016]]]).
-Also plants, such as *Mimosa Pudica*, have been observed displaying habituation features ([[Learning in Plants - Lessons from Mimosa pudica [abramson2016]]]). 
+Slime moulds are aneural life forms, and among the simplest organisms, with documented habituation processes, possibly relying on epigenetic changes of chemoreceptors ([[Habituation in non-neural organisms - evidence from slime moulds (boisseau2016)]]).
+Also plants, such as *Mimosa Pudica*, have been observed displaying habituation features
+([[Learning in Plants - Lessons from Mimosa pudica (abramson2016)]])
 
 
 ## sensitization
@@ -33,5 +34,5 @@ Increase of number of active zones of transmitter release
 Broad in pairing defensive behaviors to a variety of stimuli.  
 
 ---
-- [[Is There a Cell-Biological Alphabet for Simple Forms of Learning [hawkins1984]]]
-- [[The evolution of learning [br2004]]]
+- [[Is There a Cell-Biological Alphabet for Simple Forms of Learning (hawkins1984)]] 
+- [[The evolution of learning (br2004)]]

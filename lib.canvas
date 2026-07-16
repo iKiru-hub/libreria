@@ -1,16 +1,16 @@
 {
 	"nodes":[
-		{"id":"cc69854b3921f17e","type":"file","file":"lib/Decision theory, reinforcement learning, and the brain [dayanDecisionTheoryReinforcement2008].md","x":560,"y":-61,"width":400,"height":158},
-		{"id":"0629b9bb7e755a02","type":"file","file":"lib/Algorithms for survival - a comparative perspective on emotions [bach2017].md","x":0,"y":-61,"width":400,"height":113},
-		{"id":"7a073a907e037d42","type":"file","file":"lib/Public Information - From Nosy Neighbors to Cultural Evolution [danchin2004].md","x":-680,"y":-775,"width":426,"height":119},
-		{"id":"da903e90c66cbaa1","type":"file","file":"lib/What is cognition [bayne2019].md","x":-1280,"y":-61,"width":400,"height":50},
-		{"id":"1a931510412db081","type":"file","file":"lib/An Evolutionary Perspective on Information Processing [trimmer2014].md","x":-720,"y":369,"width":400,"height":131},
-		{"id":"1e8e98d447e1e94e","type":"file","file":"lib/Exposing the behavioral gambit - the evolution of learning and decision rules [fawcett2013].md","x":-1360,"y":347,"width":400,"height":153},
-		{"id":"47b921a4dccedefa","type":"file","file":"lib/Environmental complexity and regularity shape the evolution of cognition [turner2024].md","x":-1200,"y":760,"width":400,"height":120},
-		{"id":"0816c0b787ee1763","type":"file","file":"lib/Bet‐hedging—a triple trade‐off between means, variances and correlations [starrfelt2012].md","x":-1180,"y":-726,"width":400,"height":114},
-		{"id":"9989a6bbd9fdfe6d","type":"file","file":"lib/The metabolic cost of neural information [laughlin1998].md","x":-80,"y":-700,"width":400,"height":88},
+		{"id":"cc69854b3921f17e","type":"file","file":"lib/Decision theory, reinforcement learning, and the brain (dayanDecisionTheoryReinforcement2008).md","x":560,"y":-61,"width":400,"height":158},
+		{"id":"0629b9bb7e755a02","type":"file","file":"lib/Algorithms for survival - a comparative perspective on emotions (bach2017).md","x":0,"y":-61,"width":400,"height":113},
+		{"id":"7a073a907e037d42","type":"file","file":"lib/Public Information - From Nosy Neighbors to Cultural Evolution (danchin2004).md","x":-680,"y":-775,"width":426,"height":119},
+		{"id":"da903e90c66cbaa1","type":"file","file":"lib/What is cognition (bayne2019).md","x":-1280,"y":-61,"width":400,"height":50},
+		{"id":"1a931510412db081","type":"file","file":"lib/An Evolutionary Perspective on Information Processing (trimmer2014).md","x":-720,"y":369,"width":400,"height":131},
+		{"id":"1e8e98d447e1e94e","type":"file","file":"lib/Exposing the behavioral gambit - the evolution of learning and decision rules (fawcett2013).md","x":-1360,"y":347,"width":400,"height":153},
+		{"id":"47b921a4dccedefa","type":"file","file":"lib/Environmental complexity and regularity shape the evolution of cognition (turner2024).md","x":-1200,"y":760,"width":400,"height":120},
+		{"id":"0816c0b787ee1763","type":"file","file":"lib/Bet‐hedging—a triple trade‐off between means, variances and correlations (starrfelt2012).md","x":-1180,"y":-726,"width":400,"height":114},
+		{"id":"9989a6bbd9fdfe6d","type":"file","file":"lib/The metabolic cost of neural information (laughlin1998).md","x":-80,"y":-700,"width":400,"height":88},
 		{"id":"feda6f9dd47f57e5","type":"file","file":"lib/Habituation in non-neural organisms - evidence from slime moulds [boisseau2016].md","x":-1760,"y":-90,"width":400,"height":132},
-		{"id":"985b9381f2386186","type":"file","file":"lib/Information and its use by animals in evolutionary ecology [dall2005].md","x":-720,"y":-14,"width":400,"height":111}
+		{"id":"985b9381f2386186","type":"file","file":"lib/Information and its use by animals in evolutionary ecology (dall2005).md","x":-720,"y":-14,"width":400,"height":111}
 	],
 	"edges":[]
 }
