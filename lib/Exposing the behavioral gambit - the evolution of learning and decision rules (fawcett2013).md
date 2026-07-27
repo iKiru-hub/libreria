@@ -18,7 +18,7 @@ adaptation occurs not only through genetic evolution but also through changes th
 
 additional, unstated assumption: that the psychological mechanisms underlying flexible decision making do not constrain the expression of adaptive behavior and allow animals to reach the optimal solution to a given problem. We refer to this extra assumption as the behavioral gambit
 
-We believe it is critical that researchers recognize when they rely on the behavioral gambit for two key reasons
+We believe it is critical that researchers recognize when they rely on the [[behavioral gambit]] for two key reasons
 
 evolved psychological mechanisms can prevent animals from behaving optimally in specific situations
 

@@ -14,4 +14,3 @@ Plausible criteria ([[Use and usability - concepts of representation in philosop
 - information is *useful*
 - information is in a *usable* format
 - *causation* within the system
-
